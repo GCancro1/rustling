@@ -5,8 +5,20 @@ struct Point {
 }
 
 #[derive(Debug)]
+struct size {
+    height: u64,
+    width: u64,
+}
+
+//
+#[derive(Debug)]
 enum Message {
-    // TODO: Define the different variants used below.
+    Move(Point),
+    Echo(String),
+    ChangeColor(i32, i32, i32),
+    Resize { width: u64, height: u64 },
+    Quit,
+
 }
 
 impl Message {
