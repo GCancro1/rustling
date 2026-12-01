@@ -1,3 +1,4 @@
+
 fn factorial(num: u64) -> u64 {
     // TODO: Complete this function to return the factorial of `num` which is
     // defined as `1 * 2 * 3 * … * num`.
@@ -10,10 +11,20 @@ fn factorial(num: u64) -> u64 {
     // - additional variables
     // For an extra challenge, don't use:
     // - recursion
+    let mut out = 1;
+    // visit.insert(1, 1);
+    for i in 1..num+1 {
+        // println!("{}", i);
+        out *= i;
+    }
+    out
 }
 
 fn main() {
     // You can optionally experiment here.
+    println!("hi");
+    factorial(3);
+    println!("hi");
 }
 
 #[cfg(test)]
